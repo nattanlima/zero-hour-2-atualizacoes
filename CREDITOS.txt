@@ -17,6 +17,9 @@ Versão modificada em dezembro de 2026. Não é o programa original.
   "20100614thunder7", de csengeri (CC BY); "thunderstorm-raw-data", de Erdie (CC BY), em freesound.org;
   "Thunder", de chrscrwfrd18, "20120202 Bangkok Thunderstorm", de kijjaz, e "Fireworks", de soundmary (CC0).
   Conjunto ESC-50: https://github.com/karolpiczak/ESC-50
+- Sons do General de Artilharia: "Whelen WPS-3016 Siren", de 2887679652; tiro do C-RAM, freesound 163119, de qubodup;
+  "MOTRComb_Diesel Generator 03", de KVV_Audio; "G11-24_B-52 Jet Fly By", de craigsmith (todos CC0, freesound.org).
+- Sons de preparo da .50: gravações de qubodup, FilmmakersManual e serotonin (CC0, freesound.org).
 - FFmpeg 8.1.2, sem mudança: LGPL v2.1 ou posterior, https://ffmpeg.org
 - go-bsdiff: Gabriel Ochsenhofer, licença MIT. Instalador feito com NSIS.
 

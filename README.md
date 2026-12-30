@@ -1,5 +1,7 @@
 # Código-fonte da versão 2.0.35
 
+Vale também para a 2.0.36, que só troca imagens: o programa é o mesmo.
+
 GPL v3 com os termos adicionais de `LICENSE.md`. EA has not endorsed and does not support this product.
 
 Junte as partes: `cat codigo-fonte-2.0.35.tar.xz.0? > codigo-fonte-2.0.35.tar.xz`

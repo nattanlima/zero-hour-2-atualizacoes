@@ -20,6 +20,8 @@ Versão modificada em dezembro de 2026. Não é o programa original.
 - Sons do General de Artilharia: "Whelen WPS-3016 Siren", de 2887679652; tiro do C-RAM, freesound 163119, de qubodup;
   "MOTRComb_Diesel Generator 03", de KVV_Audio; "G11-24_B-52 Jet Fly By", de craigsmith (todos CC0, freesound.org).
 - Sons de preparo da .50: gravações de qubodup, FilmmakersManual e serotonin (CC0, freesound.org).
+- Animações dos soldados, partes da base: biblioteca Quaternius (CC0) e CMU Graphics Lab Motion Capture Database,
+  http://mocap.cs.cmu.edu. Letras pintadas nos veículos: fonte Liberation Sans (SIL OFL).
 - Imagens de botões e retratos: parte são fotos dos nossos modelos 3D, parte foi feita por inteligência artificial.
 - FFmpeg 8.1.2, sem mudança: LGPL v2.1 ou posterior, https://ffmpeg.org
 - go-bsdiff: Gabriel Ochsenhofer, licença MIT. Instalador feito com NSIS.

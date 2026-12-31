@@ -20,6 +20,9 @@ Versão modificada em dezembro de 2026. Não é o programa original.
 - Sons do General de Artilharia: "Whelen WPS-3016 Siren", de 2887679652; tiro do C-RAM, freesound 163119, de qubodup;
   "MOTRComb_Diesel Generator 03", de KVV_Audio; "G11-24_B-52 Jet Fly By", de craigsmith (todos CC0, freesound.org).
 - Som do MQ-9: editado de "Airplane Turboprop (Outside Perspective) 2", de Saladsounds (CC0, freesound.org).
+- Sons de armar e desarmar o M777: editados de vídeos do Exército e dos Fuzileiros dos EUA, domínio público (DVIDS 943842,
+  Capt. Thomas McCarty; 943826, PFC Hunter Carpenter; 1032835, Sgt. Maksim Masloboev). The appearance of U.S. Department
+  of Defense (DoD) visual information does not imply or constitute DoD endorsement.
 - Chão e estradas em alta definição: texturas de Poly Haven e ambientCG (CC0).
 - Sons de preparo da .50: gravações de qubodup, FilmmakersManual e serotonin (CC0, freesound.org).
 - Animações dos soldados, partes da base: biblioteca Quaternius (CC0) e CMU Graphics Lab Motion Capture Database,
